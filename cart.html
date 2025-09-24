@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang=\"en\">
+<head>
+  <meta charset=\"UTF-8\" />
+  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />
+  <title>Niyantri Cafe - Cart</title>
+  <meta name=\"description\" content=\"Cart summary for Niyantri Cafe.\" />
+  <script src=\"https://cdn.tailwindcss.com\"></script>
+</head>
+<body class=\"font-sans bg-white text-gray-900\">
+  <header class=\"bg-white shadow\">
+    <nav class=\"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between\">
+      <a href=\"index.html\" class=\"text-2xl font-bold font-[Montserrat]\">Niyantri Cafe</a>
+      <div class=\"hidden md:flex items-center space-x-6\">
+        <a href=\"index.html\" class=\"hover:text-gray-700\">Home</a>
+        <a href=\"menu.html\" class=\"hover:text-gray-700\">Menu</a>
+        <a href=\"about.html\" class=\"hover:text-gray-700\">About Us</a>
+        <a href=\"contact.html\" class=\"hover:text-gray-700\">Contact</a>
+        <a href=\"cart.html\" class=\"hover:text-gray-700\">Cart</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class=\"py-16\">
+    <div class=\"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8\">
+      <h1 class=\"font-[Montserrat] text-3xl md:text-4xl font-bold mb-6\">Your Cart</h1>
+      <section class=\"bg-white rounded-lg shadow p-6 mb-6\">
+        <div class=\"flex items-center justify-between mb-2\">
+          <div class=\"flex items-center space-x-3\">
+            <img src=\"https://images.pexels.com/photos/302897/pexels-photo-302897.jpeg?auto=compress&cs=tinysrgb&h=650&w=940\" alt=\"Latte image\" class=\"w-16 h-16 object-cover rounded\" />
+            <div>
+              <h4 class=\"font-[Montserrat]\">Latte</h4>
+              <p class=\"text-sm text-gray-600\">$4.50</p>
+            </div>
+          </div>
+          <div class=\"flex items-center gap-2\">
+            <button class=\"px-2 py-1 rounded bg-gray-100\">-</button>
+            <span>1</span>
+            <button class=\"px-2 py-1 rounded bg-gray-100\">+</button>
+          </div>
+        </div>
+      </section>
+      <div class=\"flex justify-end items-center space-x-4\">
+        <a href=\"menu.html\" class=\"border border-gray-300 px-4 py-2 rounded\">Continue Shopping</a>
+        <a href=\"checkout.html\" class=\"bg-[#D2B48C] text-black px-4 py-2 rounded\">Checkout</a>
+      </div>
+      <div class=\"mt-6 border-t border-gray-200 pt-4 text-right\">
+        <p class=\"text-sm text-gray-600\">Subtotal: $4.50</p>
+        <p class=\"text-sm text-gray-600\">Tax: $0.40</p>
+        <p class=\"text-lg font-semibold\">Total: $4.90</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class=\"bg-[#3C2415] text-white\">
+    <div class=\"max-w-7xl mx-auto px-4 py-12\">
+      <p class=\"text-center text-sm text-gray-200\">© 2025 Niyantri Cafe. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
